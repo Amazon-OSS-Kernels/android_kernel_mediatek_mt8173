@@ -42,7 +42,7 @@ endif
 
 obj-$(CONFIG_HID_A4TECH)	+= hid-a4tech.o
 obj-$(CONFIG_HID_ACRUX)		+= hid-axff.o
-obj-$(CONFIG_HID_AMAZON_acc123) += hid-acc123.o
+obj-$(CONFIG_HID_AMAZON_ASPEN) += hid-aspen.o
 obj-$(CONFIG_HID_APPLE)		+= hid-apple.o
 obj-$(CONFIG_HID_APPLEIR)	+= hid-appleir.o
 obj-$(CONFIG_HID_AUREAL)        += hid-aureal.o
