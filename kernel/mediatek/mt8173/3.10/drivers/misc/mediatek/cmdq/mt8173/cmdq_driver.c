@@ -355,6 +355,13 @@ static long cmdq_driver_create_secure_medadata(struct cmdqCommandStruct *pComman
 		return -EFAULT;
 	}
 
+	/* mdp max secure matadata count is 9. */
+	if (pCommand->secData.addrMetadataCount >= 10) {
+		CMDQ_ERR("invalid metadata count:%d\n",
+			pCommand->secData.addrMetadataCount);
+		return -EFAULT;
+	}
+
 	/* revise max count field */
 	pCommand->secData.addrMetadataMaxCount = pCommand->secData.addrMetadataCount;
 
